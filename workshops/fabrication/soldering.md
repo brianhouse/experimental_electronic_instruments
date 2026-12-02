@@ -60,6 +60,14 @@ SAW-der
 ![](media/soldering.gif)
 
 
+## Pins and pads
+
+If you are soldering pins through pad holes (such as putting headers on a breakout board or setting up a perma-board), follow this approach:
+
+
+![](media/soldering_steps.png)
+
+
 ## More resources + tutorials
 - [How to Solder Electronics](https://www.youtube.com/watch?v=IpkkfK937mU)
 - [Adafruit guide to excellent soldering](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-guide-excellent-soldering.pdf)

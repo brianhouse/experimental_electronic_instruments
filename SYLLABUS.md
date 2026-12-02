@@ -243,10 +243,11 @@ Our college is named after a white colonizer and is built in the Kwinitekw Valle
 ### Week 13
 
 #### Monday 11/30
-- Alec and Gabe presentations
+- Gabe presentations
 - Final project prototype critique
 
 #### Wednesday 12/2
+- Alec presentation
 - Reading due: Alex Galloway, ["The Unworkable Interface"](readings/galloway_interface.pdf) (2012)
 - Questions and work time
  
